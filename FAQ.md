@@ -1,6 +1,6 @@
 **Q: How does this project differ from Selenium / WebDriver?**
 
-A: The main thing is PizzaScript captures page load performance metrics and can modify/examine HTTP
+The main thing is PizzaScript captures page load performance metrics and can modify/examine HTTP
 requests during the test.  You could use a proxy with Selenium to do this, but doing so can cause 
 subtle changes to how requests are made (e.g. packet timings, http concurrency, http headers, http
 version, SSL protocol).
@@ -23,10 +23,10 @@ testing is a better choice.
 
 **Q: Is there a script recorder?**
 
-A: There's an IDE for writing and debugging scripts. CSS selectors can be generated
+There's an IDE for writing and debugging scripts. CSS selectors can be generated
 for HTML elements by clicking on them.  This makes it very efficient to write scripts
 once you have a basic understanding of the API.
 
 **Q: What browsers are supported?**
 
-A: Currently only Chrome is supported.
+Currently only Chrome is supported.
