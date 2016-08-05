@@ -8,4 +8,4 @@ Welcome to the PizzaScript wiki.
 
 [[Internals]]
 
-[[setttings.ini]]
+[[settings.ini]]
