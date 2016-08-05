@@ -1,7 +1,9 @@
 Welcome to the PizzaScript wiki.
 
-[Command Line Options](https://github.com/loadtestgo/pizzascript/wiki/Command Line Options)
+[Command Line Options](/loadtestgo/pizzascript/wiki/Command Line Options)
 
-[FAQ](https://github.com/loadtestgo/pizzascript/wiki/FAQ)
+[Chrome Setup](/loadtestgo/pizzascript/wiki/Chrome Setup)
 
-[Internals](https://github.com/loadtestgo/pizzascript/wiki/Internals)
+[FAQ](/loadtestgo/pizzascript/wiki/FAQ)
+
+[Internals](/loadtestgo/pizzascript/wiki/Internals)
