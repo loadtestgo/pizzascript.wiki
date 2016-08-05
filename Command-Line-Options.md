@@ -29,7 +29,7 @@ bin/script-editor -console scripts/google.js -har
 
 The file is saved to the same file path as the script was loaded from, but with ```.har``` appended, in this case: ```scripts/google.js.har```
 
-## Open a Script in the Editor
+## Open File in the Editor
 
 ```
 bin/script-editor scripts/google.js
@@ -45,4 +45,43 @@ If you don't want to open the editor, but still want to control the browser inte
 bin/script-editor -console
 ```
 
-Can be useful if you want to run the browser headless, or only have SSH access to a machine.
+```
+>> var b = pizza.open("www.google.com")
+Launched Chrome version 51.0.2704.103
+>> b.query("input[name='q']")
+[
+  {
+    "path": "#lst-ib",
+    "visible": true,
+    "pos": {
+      "top": 328,
+      "left": 291.5,
+      "width": 425,
+      "height": 26
+    },
+    "attributes": {
+      "aria-autocomplete": "both",
+      "role": "combobox",
+      "autocomplete": "off",
+      "maxlength": "2048",
+      "aria-haspopup": "false",
+      "dir": "ltr",
+      "title": "Search",
+      "type": "text",
+      "spellcheck": "false",
+      "name": "q",
+      "id": "lst-ib",
+      "class": "gsfi lst-d-f",
+      "value": "",
+      "aria-label": "Search"
+    },
+    "tag": "input",
+    "zIndex": "6"
+  }
+]
+>> b.close();
+Closing Chrome...
+>> exit()
+```
+
+This can be useful if you want to run the browser headless, or only have SSH access to a machine.
