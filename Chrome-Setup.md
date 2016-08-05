@@ -8,7 +8,7 @@ However there are bound to be cases where you either don't want the version that
 4.  Otherwise check the path for `chrome` (Windows), `google-chrome` (Linux), or `Google Chrome` (OSX)
 5.  If there was no Chrome on the path or it wasn't executable by the current user print an error
 
-The exact logic lives here: [ChromeProcess.findChrome()](pizzascript/script-engine/src/main/java/com/loadtestgo/script/engine/internal/browsers/chrome/ChromeProcess.java).
+The exact logic lives here: [ChromeProcess.findChrome()](https://raw.githubusercontent.com/loadtestgo/pizzascript/HEAD/script-engine/src/main/java/com/loadtestgo/script/engine/internal/browsers/chrome/ChromeProcess.java).
 
 No automation 'driver' is required for Chrome, this is built-in to PizzaScript.  Generally PizzaScript is backward compatible with previous versions of Chrome.  Future versions?  Well that's somewhat out of our control, but we do run an auto upgrading instance, that should detect issues pretty promptly!
 
