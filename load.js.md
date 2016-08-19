@@ -2,7 +2,7 @@ Save the following to ```foo.js```
 
 ```javascript
 a = "hello there,";
-function doStuff() {
+doStuff = function() {
     console.log("stuff is now being done");
 }
 ```
