@@ -1,3 +1,5 @@
+## Tech Overview
+
 - Script are written in JavaScript and executed using Java Rhino.
 
 - Chrome is launched and controlled from the Java process.
@@ -14,45 +16,45 @@
 
 - We have access to both the [Chrome Extensions API](https://developer.chrome.com/extensions/api_index) and the [DevTools API](https://chromium.googlesource.com/chromium/blink/+/master/Source/devtools/protocol.json).
 
-== Directory Structure
+## Directory Structure
 
-=== bin/
+### bin/
 
 (Once) Useful scripts.
 
-=== docs/
+### docs/
 
 Files served up at [pizzascript.org](http://pizzascript.org).
 
-=== script-api/
+### script-api/
 
 PizzaScript API specification.  There's a JavaScript file here we use to generate the docs.  It also contains the Java API for scripting if you don't want to use JavaScript.
 
-=== script-editor/
+### script-editor/
 
 The editor, written in Java Swing.  It has a built-in Rhino debugger, JavaScript Editor & page results viewer.
 
-=== script-engine/
+### script-engine/
 
 Contains both the Chrome extension and the Rhino JavaScript execution environment.  The resulting JAR can be used to execute scripts, either in Java or in JavaScript.
 
-=== script-tester
+### script-tester
 
-Test webserver for testing browsers response to bad webservers.  Also contains a test suite againest the PizzaScript API.
+Test webserver for emulating different webserver responses.  Useful to test the script API against to make sure it issues appropriate failures.  Also contains a test suite against the PizzaScript API.
 
-=== scripts
+### scripts
 
-Some example scripts. These packaged up in the release zip.
- 
-=== util
+Some example scripts. These are packaged up in the release zip.
+
+### util
 
 Common utilities.
 
-=== view-metrics
+### view-metrics
 
 HAR viewer and other JavaScript / CSS / HTML for visualisation of results.
 
-=== websocket
+### websocket
 
 [Java_WebSocket](https://github.com/TooTallNate/Java-WebSocket) version with some fixes.  The released version is not good, it has some deadlocks.  We might want to modify this in future to simplify locking in our app.
  
