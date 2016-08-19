@@ -11,3 +11,5 @@
   also the DevTools API to implement its automation features.
 
 - Page load and http timings are recorded using the DevTools API.
+
+We have access to both the [Chrome Extensions API](https://developer.chrome.com/extensions/api_index) and the [DevTools API](https://chromium.googlesource.com/chromium/blink/+/master/Source/devtools/protocol.json).
