@@ -16,9 +16,9 @@ Welcome to the PizzaScript wiki.
 
 [[Site Login|sitelogin.js]]
 
-[[Load Mobile Site|mobile.js]]
+[[Emulate Mobile|mobile.js]]
 
-[[Save Screenshot|screenshot.js]]
+[[Save a Screenshot|screenshot.js]]
 
 [[Load External File|load.js]]
 
