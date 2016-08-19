@@ -15,3 +15,10 @@ load("foo.js");
 console.log(a);
 doStuff();
 ```
+
+The output is:
+
+```
+hello there,
+stuff is now being done
+```
