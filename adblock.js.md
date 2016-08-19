@@ -1,5 +1,5 @@
 ```javascript
-// Open the browser (but don't open the page just yet)
+// Open the browser (but don't open a web page just yet)
 var b = pizza.open();
 
 // Tell browser to block known 3rd party beacons and adverts
