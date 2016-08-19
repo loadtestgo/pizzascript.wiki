@@ -26,6 +26,8 @@ Welcome to the PizzaScript wiki.
 
 [[Ad Block|adblock.js]]
 
+[[Write File|writefile.js]]
+
 # Dev
 
 [[Internals]]
