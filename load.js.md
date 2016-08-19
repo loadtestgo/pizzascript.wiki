@@ -16,6 +16,8 @@ console.log(a);
 doStuff();
 ```
 
+`foo.js` is loaded from the current working directory.
+
 The output is:
 
 ```
