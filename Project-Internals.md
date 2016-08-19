@@ -12,4 +12,47 @@
 
 - Page load and http timings are recorded using the DevTools API.
 
-We have access to both the [Chrome Extensions API](https://developer.chrome.com/extensions/api_index) and the [DevTools API](https://chromium.googlesource.com/chromium/blink/+/master/Source/devtools/protocol.json).
+- We have access to both the [Chrome Extensions API](https://developer.chrome.com/extensions/api_index) and the [DevTools API](https://chromium.googlesource.com/chromium/blink/+/master/Source/devtools/protocol.json).
+
+== Directory Structure
+
+=== bin/
+
+(Once) Useful scripts.
+
+=== docs/
+
+Files served up at [pizzascript.org](http://pizzascript.org).
+
+=== script-api/
+
+PizzaScript API specification.  There's a JavaScript file here we use to generate the docs.  It also contains the Java API for scripting if you don't want to use JavaScript.
+
+=== script-editor/
+
+The editor, written in Java Swing.  It has a built-in Rhino debugger, JavaScript Editor & page results viewer.
+
+=== script-engine/
+
+Contains both the Chrome extension and the Rhino JavaScript execution environment.  The resulting JAR can be used to execute scripts, either in Java or in JavaScript.
+
+=== script-tester
+
+Test webserver for testing browsers response to bad webservers.  Also contains a test suite againest the PizzaScript API.
+
+=== scripts
+
+Some example scripts. These packaged up in the release zip.
+ 
+=== util
+
+Common utilities.
+
+=== view-metrics
+
+HAR viewer and other JavaScript / CSS / HTML for visualisation of results.
+
+=== websocket
+
+[Java_WebSocket](https://github.com/TooTallNate/Java-WebSocket) version with some fixes.  The released version is not good, it has some deadlocks.  We might want to modify this in future to simplify locking in our app.
+ 
