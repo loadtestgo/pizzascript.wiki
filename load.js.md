@@ -18,6 +18,8 @@ doStuff();
 
 `foo.js` is loaded from the current working directory.
 
+`foo.js` sets `a` and `doStuff` on the top level scope so the above script can access them after `load('foo.js')` is called.
+
 The output is:
 
 ```
