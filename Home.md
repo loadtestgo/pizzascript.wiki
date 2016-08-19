@@ -14,7 +14,7 @@ Welcome to the PizzaScript wiki.
 
 [[Basic|basic.js]]
 
-[[Site Login|site-login.js]]
+[[Site Login|sitelogin.js]]
 
 [[Load Mobile Site|mobile.js]]
 
@@ -22,9 +22,9 @@ Welcome to the PizzaScript wiki.
 
 [[Load External File|load.js]]
 
-[[Single Page App|single-page.js]]
+[[Single Page App|singlepage.js]]
 
-[[Ad Block|ad-block.js]]
+[[Ad Block|adblock.js]]
 
 # Dev
 
