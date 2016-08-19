@@ -22,7 +22,7 @@ Welcome to the PizzaScript wiki.
 
 [[Load External File|load.js]]
 
-[[Single Page App|singlepage.js]]
+[[Single Page App|singlepageapp.js]]
 
 [[Ad Block|adblock.js]]
 
