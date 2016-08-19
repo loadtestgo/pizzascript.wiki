@@ -15,7 +15,7 @@ To run a script without bringing up the editor window:
 bin/script-editor -console scripts/google.js
 ```
 
-If the script fails the command will exit with a status code of `1` and the error will be printed to <stderr>. E.g.
+If the script fails the command will exit with a status code of `1` and the error will be printed to \<stderr\>. 
 
 ```
 TypeError: Cannot find function doesNotExist
