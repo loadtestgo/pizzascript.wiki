@@ -1,11 +1,17 @@
 Welcome to the PizzaScript wiki.
 
+# Docs
+
+[[FAQ]]
+
 [[Command Line Options]]
 
 [[Chrome Setup]]
 
-[[FAQ]]
+[[settings.ini]]
+
+# Dev
 
 [[Internals]]
 
-[[settings.ini]]
+[[Release instructions]]
