@@ -34,6 +34,6 @@ Attach the file built & tested earlier:
 
 The following contain links need to manually updated:
 
-* (README.md)[]
-* (index.html)[]
+* The main [README.md](https://raw.githubusercontent.com/loadtestgo/pizzascript/HEAD/README.md)
+* The gh-pages [index.html](https://raw.githubusercontent.com/loadtestgo/pizzascript/gh-pages/index.html)
 
