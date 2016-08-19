@@ -30,6 +30,6 @@ Welcome to the PizzaScript wiki.
 
 # Dev
 
-[[Internals]]
+[[Project Internals]]
 
 [[Release instructions]]
