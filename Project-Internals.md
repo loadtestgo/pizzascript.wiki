@@ -38,19 +38,19 @@ The editor, written in Java Swing.  It has a built-in Rhino debugger, JavaScript
 
 Contains both the Chrome extension and the Rhino JavaScript execution environment.  The resulting JAR can be used to execute scripts, either in Java or in JavaScript.
 
-### script-tester
+### script-tester/
 
 Test webserver for emulating different webserver responses.  Useful to test the script API against to make sure it issues appropriate failures.  Also contains a test suite against the PizzaScript API.
 
-### scripts
+### scripts/
 
 Some example scripts. These are packaged up in the release zip.
 
-### util
+### util/
 
 Common utilities.
 
-### view-metrics
+### view-metrics/
 
 HAR viewer and other JavaScript / CSS / HTML for visualisation of results.
 
