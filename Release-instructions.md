@@ -7,7 +7,7 @@ Update the gradle.properties file using the gradle task:
 ### Build & Test
 
 ````
-gradle distZip
+gradle distZip -Prelease
 unzip script-editor/build/distributions/script-editor-x.x.x.zip
 script-editor-x.x.x/bin/script-editor
 ````
