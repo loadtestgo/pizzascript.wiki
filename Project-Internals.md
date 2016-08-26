@@ -57,4 +57,3 @@ HAR viewer and other JavaScript / CSS / HTML for visualisation of results.
 ### websocket/
 
 [Java_WebSocket](https://github.com/TooTallNate/Java-WebSocket) version with some fixes.  The released version is not good, it has some deadlocks.  We might want to modify this in future to simplify locking in our app.
- 
