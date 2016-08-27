@@ -28,6 +28,8 @@ Welcome to the PizzaScript wiki.
 
 [[Write File|writefile.js]]
 
+[[Moar Examples|Examples]]
+
 # Dev
 
 [[Project Internals]]
