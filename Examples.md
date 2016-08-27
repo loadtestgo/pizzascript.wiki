@@ -25,3 +25,5 @@
 [[User Agent|useragent.js]]
 
 [[Modify HTTP Headers|modifyheaders.js]]
+
+[[Traffic Shaping|trafficshaping.js]]
