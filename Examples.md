@@ -13,3 +13,5 @@
 [[Ad Block|adblock.js]]
 
 [[Write File|writefile.js]]
+
+[[Redirect URLs|rewrite.js]]
