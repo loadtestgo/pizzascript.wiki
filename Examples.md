@@ -23,3 +23,5 @@
 [[Verify Element|verifyelement.js]]
 
 [[User Agent|useragent.js]]
+
+[[Modify HTTP Headers|modifyheaders.js]]
