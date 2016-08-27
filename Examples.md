@@ -21,3 +21,5 @@
 [[Verify Text|verifytext.js]]
 
 [[Verify Element|verifyelement.js]]
+
+[[User Agent|useragent.js]]
