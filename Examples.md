@@ -15,3 +15,9 @@
 [[Write File|writefile.js]]
 
 [[Redirect URLs|rewrite.js]]
+
+[[Verify HTTP Request|verifyrequest.js]]
+
+[[Verify Text|verifytext.js]]
+
+[[Verify Element|verifyelement.js]]
