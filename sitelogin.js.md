@@ -26,7 +26,7 @@ b.click("button:contains(Login):nth(1)");
 b.waitPageLoad();
 ```
 
-## [Nopcommerce](http://demo.nopcommerce.com)
+## [nopCommerce](http://demo.nopcommerce.com)
 
 ```javascript
 // Note this script will fail unless you register a user with the
