@@ -1,3 +1,5 @@
+[loadtestgo.com](https://loadtestgo.com)
+
 ```javascript
 var b = pizza.open();
 
@@ -23,6 +25,8 @@ b.click("button:contains(Login):nth(1)");
 // redirects are automatically waited on by Browser.waitPageLoad()
 b.waitPageLoad();
 ```
+
+[demo.nopcommerce.com](http://demo.nopcommerce.com)
 
 ```javascript
 // Note this script will fail unless you register a user with the
