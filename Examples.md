@@ -1,4 +1,4 @@
-[[Basic|basic.js]]
+[[Load a URL|basic.js]]
 
 [[Site Login|sitelogin.js]]
 
