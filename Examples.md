@@ -27,3 +27,5 @@
 [[Modify HTTP Headers|modifyheaders.js]]
 
 [[Traffic Shaping|trafficshaping.js]]
+
+[[Set/Read Cookies|cookies.js]]
