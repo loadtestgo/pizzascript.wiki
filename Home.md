@@ -10,6 +10,8 @@ Welcome to the PizzaScript wiki.
 
 [[settings.ini]]
 
+[[Jenkins Setup]]
+
 # Examples
 
 [[Basic|basic.js]]
