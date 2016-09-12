@@ -1,5 +1,7 @@
+# PizzaScript Editor
+
 ```
-script-editor [options] [filename]
+pizzascript-ide [options] [filename]
 
   -console / -c   start on the console (no gui)
   -har            save a HTTP Archive file after running console script
@@ -7,32 +9,10 @@ script-editor [options] [filename]
   -version / -v   print the version number
 ```
 
-## Run a Script
-
-To run a script without bringing up the editor window:
-
-```
-bin/script-editor -console scripts/google.js
-```
-
-If the script fails the command will exit with a status code of `1` and the error will be printed to \<stderr\>. 
-
-```
-TypeError: Cannot find function doesNotExist
-```
-
-Details of all the pages and HTTP items downloaded can be saved off into a [Http Archive](https://dvcs.w3.org/hg/webperf/raw-file/tip/specs/HAR/Overview.html) file.  To save a HAR file specify the ```-har``` option:
-
-```
-bin/script-editor -console scripts/google.js -har
-```
-
-The file is saved to the same file path as the script was loaded from, but with ```.har``` appended, in this case: ```scripts/google.js.har```
-
 ## Open File in the Editor
 
 ```
-bin/script-editor scripts/google.js
+bin/pizzascript-ide scripts/google.js
 ```
 
 A new editor will be launched each time.
@@ -42,7 +22,7 @@ A new editor will be launched each time.
 If you don't want to open the editor, but still want to control the browser interactively you can type the following:
 
 ```
-bin/script-editor -console
+bin/pizzascript-ide -console
 ```
 
 ```
@@ -85,3 +65,51 @@ Closing Chrome...
 ```
 
 This can be useful if you want to run the browser headless, or only have SSH access to a machine.
+
+
+# PizzaScript Test Runner
+
+```
+pizzascript [options] [file]|[directory]
+
+  --help / -h          print this help
+  --version / -v       print the version number
+  --timeout / -t       specify a per test timeout in seconds
+                       default is no timeout
+  --output / -o <dir>  output screenshots and other results to this directory
+                       output dir can be specified in json file
+                       defaults to results-<timestamp>
+  --junit              save output in junit format junit.xml under directory specified by -output
+                       defaults to results-<timestamp>/junit.xml
+
+Run a file:
+  pizzascript filename.js
+
+Run all files in a directory (each file is ran as a separate test):
+  pizzascript dir
+
+Run all tests specified by json config file (must end with .json):
+  pizzascript tests.json
+
+Run all files in a directory with a timeout of 7.5 secs per test:
+  pizzascript dir -t 7.5
+```
+
+
+## Run a Script
+
+To run a script and generate a screenshot, HAR file and log files:
+
+```
+bin/pizzascript scripts/google.js
+```
+
+If the script fails the command will exit with a status code of `1` and the error will be printed to \<stderr\>. 
+
+```
+TypeError: Cannot find function doesNotExist
+```
+
+Details of all the pages and HTTP items downloaded can be saved off into a [Http Archive](https://dvcs.w3.org/hg/webperf/raw-file/tip/specs/HAR/Overview.html) file.
+
+
