@@ -7,9 +7,10 @@ Update the gradle.properties file using the gradle task:
 ### Build & Test
 
 ````
-gradle distZip -Prelease
-unzip script-editor/build/distributions/script-editor-x.x.x.zip
-script-editor-x.x.x/bin/script-editor
+gradle clean
+gradle dist:distZip -Prelease
+unzip script-editor/build/distributions/pizzascript-x.x.x.zip
+pizzascript-x.x.x/bin/pizzascript-ide
 ````
 
 Verify that the editor loads and that basic functionality works.
@@ -26,9 +27,9 @@ Set the version to: `X.X.X`
 
 Add summary of new fixes/enhancements.
 
-Attach the file built & tested earlier:
+Attach the zip package built & tested earlier:
 
-`script-editor/build/distributions/script-editor-x.x.x.zip`
+`dist/build/distributions/pizzascript-x.x.x.zip`
 
 ### Update links
 
