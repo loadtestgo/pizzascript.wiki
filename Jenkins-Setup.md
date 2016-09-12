@@ -1,3 +1,5 @@
+
+
 With Jenkins you can setup PizzaScript to run CI performance tests.
 
 The procedure is as follows:
@@ -18,6 +20,9 @@ sudo cp -TRf pizzascript-0.2.6 /opt/pizzascript-0.2.6
 sudo ln -s /opt/pizzascript-0.2.6/bin/pizzascript /usr/local/bin/pizzascript
 ```
 
+![Jenkins Build Settings](http://pizzascript.org/jenkins-build.png)
+![Jenkins Build Settings](http://pizzascript.org/jenkins-postbuild.png)
+
 * Create a new project
   * Setup source control to checkout your PizzaScript automation scripts
   * Under build environment select 'Start Xvfb before the build, and shut it down after.'
@@ -32,6 +37,10 @@ pizzascript scripts --junit --output results -t 90
 
 * Save the project settings
 
+When you run the project, you should get results like so:
+
+![Jenkins Build Settings](http://pizzascript.org/jenkins-testsummary.png)
+![Jenkins Build Settings](http://pizzascript.org/jenkins-testwithlinks.png)
 
 
 
