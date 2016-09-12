@@ -4,12 +4,16 @@ With Jenkins you can setup PizzaScript to run CI performance tests.
 
 The procedure is as follows:
 
+### Jenkins Setup
+
 * Install the following Jenkins plugins:
   * [JUnit Plugin](https://wiki.jenkins-ci.org/display/JENKINS/JUnit+Plugin)
   * [JUnit Attachments plugin](https://wiki.jenkins-ci.org/display/JENKINS/JUnit+Attachments+Plugin) (to view screenshots and HAR files for each test)
   * [Xvfb plugin](https://wiki.jenkins-ci.org/display/JENKINS/Xvfb+Plugin)
 
-* The Xvfb plugin requires ```Xvfb``` to be installed, and it's location specified under the plugin configuration in Jenkins.
+* The Xvfb plugin requires ```Xvfb``` to be installed, and it's location specified under the plugin configuration in Jenkins.  See the [Xvfb plugin](https://wiki.jenkins-ci.org/display/JENKINS/Xvfb+Plugin) page for details.
+
+### PizzaScript Setup
 
 * Download and install PizzaScript to the Jenkins machine that will run the project.
 
@@ -20,12 +24,11 @@ sudo cp -TRf pizzascript-0.2.6 /opt/pizzascript-0.2.6
 sudo ln -s /opt/pizzascript-0.2.6/bin/pizzascript /usr/local/bin/pizzascript
 ```
 
-![Jenkins Build Settings](http://pizzascript.org/jenkins-build.png)
-![Jenkins Build Settings](http://pizzascript.org/jenkins-postbuild.png)
+### Add a new Jenkins Project
 
-* Create a new project
-  * Setup source control to checkout your PizzaScript automation scripts
-  * Under build environment select 'Start Xvfb before the build, and shut it down after.'
+* Create a new project in Jenkins to run your tests from
+* Setup source control to checkout your PizzaScript automation scripts
+* Under build environment select 'Start Xvfb before the build, and shut it down after.'
   * Add a build step to run your scripts.  The ```--junit``` flag tells PizzaScript to export a JUnit test summary.  ```--output``` specifies the output directory.  ```-t 90``` specifies a 90 seconds timeout for each test.
 
 ``` 
@@ -35,9 +38,13 @@ pizzascript scripts --junit --output results -t 90
   * Set the "Test report XMLs" to "results/junit.xml"
   * Under "Additional test report features", click 'Add' and add a "Publish test attachments" step. 
 
-* Save the project settings
+![Jenkins Build Settings](http://pizzascript.org/jenkins-build.png)
+![Jenkins Build Settings](http://pizzascript.org/jenkins-postbuild.png)
 
-When you run the project, you should get results like so:
+
+### Running
+
+After your projects executes, you should get results like so:
 
 ![Jenkins Build Settings](http://pizzascript.org/jenkins-testsummary.png)
 ![Jenkins Build Settings](http://pizzascript.org/jenkins-testwithlinks.png)
