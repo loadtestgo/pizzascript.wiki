@@ -7,7 +7,7 @@ The procedure is as follows:
   * [JUnit Attachments plugin](https://wiki.jenkins-ci.org/display/JENKINS/JUnit+Attachments+Plugin) (to view screenshots and HAR files for each test)
   * [Xvfb plugin](https://wiki.jenkins-ci.org/display/JENKINS/Xvfb+Plugin)
 
-* The Xvfb plugin requires Xvfb to be installed, and it's location specified under the plugin configuration in Jenkins.
+* The Xvfb plugin requires ```Xvfb``` to be installed, and it's location specified under the plugin configuration in Jenkins.
 
 * Download and install PizzaScript to the Jenkins machine that will run the project.
 
@@ -21,7 +21,7 @@ sudo ln -s /opt/pizzascript-0.2.6/bin/pizzascript /usr/local/bin/pizzascript
 * Create a new project
   * Setup source control to checkout your PizzaScript automation scripts
   * Under build environment select 'Start Xvfb before the build, and shut it down after.'
-  * Add a build step to run your scripts.  The ```--junit``` flag tells PizzaScript to export a JUnit test summary.  ```--output``` specifies the output directory.  ```-t 90`` specifies a 90 seconds timeout for each test.
+  * Add a build step to run your scripts.  The ```--junit``` flag tells PizzaScript to export a JUnit test summary.  ```--output``` specifies the output directory.  ```-t 90``` specifies a 90 seconds timeout for each test.
 
 ``` 
 pizzascript scripts --junit --output results -t 90
@@ -31,7 +31,6 @@ pizzascript scripts --junit --output results -t 90
   * Under "Additional test report features", click 'Add' and add a "Publish test attachments" step. 
 
 * Save the project settings
-
 
 
 
