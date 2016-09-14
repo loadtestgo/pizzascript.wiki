@@ -10,7 +10,11 @@ b.openAsync("www.yelp.com");
 b.waitForVisible("#find_desc");
 ```
 
-A note about when a page is considered loaded, there two states that happen in order:
+#### When a page is considered loaded
+
+Basically when the spiny icon stops spinning.
+
+More technically (but still not the whole story by a long shot), there two states that happen in order:
 
 1. domComplete
 
