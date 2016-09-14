@@ -27,6 +27,23 @@ There's an IDE for writing and debugging scripts. CSS selectors can be generated
 for HTML elements by clicking on them.  This makes it very efficient to write scripts
 once you have a basic understanding of the API.
 
+**Q: When does PizzaScript consider a page loaded
+
+Basically when the spiny icon in the browser stops spinning.
+
+More technically (but still not the whole story by a long shot unfortuantly), there two states that happen in order:
+
+1. domComplete
+
+All javascript / css / images currently known about are downloaded and parsed.
+
+2. onload
+
+All JavaScript currently known about is downloaded, parsed, executed for the first time, any onload callbacks are complete.
+
+The 'currently known about' can be the kicker, as some http items (especially 3rd party content) can reference other further http items.  There can also be timing issues where sometimes the last onload callback is executed before others get a chance to register their own onload callbacks and sometimes it isn't.
+
+
 **Q: What browsers are supported?**
 
 Currently only Chrome is supported.
