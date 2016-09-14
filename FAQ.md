@@ -1,3 +1,8 @@
+**Q: Can I setup a Continuous Integration (CI) job to show performance over time?**
+
+For sure.  Check out the [Jenkins-Setup](https://github.com/loadtestgo/pizzascript/wiki/Jenkins-Setup).  Bamboo *probably* works very similar to this but we haven't tried yet. 
+
+
 **Q: How does this project differ from Selenium / WebDriver?**
 
 The main thing is PizzaScript captures page load performance metrics and can modify/examine HTTP
@@ -21,11 +26,18 @@ There are things Selenium does better though, not least of which is its compress
 browser support.  If you want to run scripts on a wide range of browser Selenium based
 testing is a better choice.
 
+
 **Q: Is there a script recorder?**
 
 There's an IDE for writing and debugging scripts. CSS selectors can be generated
 for HTML elements by clicking on them.  This makes it very efficient to write scripts
 once you have a basic understanding of the API.
+
+
+**Q: What browsers are supported?**
+
+Currently only Chrome is supported.
+
 
 **Q: When does PizzaScript consider a page loaded**
 
@@ -42,11 +54,3 @@ All javascript / css / images currently known about are downloaded and parsed.
 All JavaScript currently known about is downloaded, parsed, executed for the first time, any onload callbacks are complete.
 
 The 'currently known about' can be the kicker, as some http items (especially 3rd party content) can reference other further http items.  There can also be timing issues where sometimes the last onload callback is executed before others get a chance to register their own onload callbacks and sometimes it isn't.
-
-**Q: Can I setup a Continuous Integration (CI) job to show performance over time?**
-
-For sure.  Check out the [Jenkins-Setup](https://github.com/loadtestgo/pizzascript/wiki/Jenkins-Setup).  Bamboo *probably* works very similar to this but we haven't tried yet. 
-
-**Q: What browsers are supported?**
-
-Currently only Chrome is supported.
