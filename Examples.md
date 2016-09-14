@@ -29,3 +29,7 @@
 [[Traffic Shaping|trafficshaping.js]]
 
 [[Set/Read Cookies|cookies.js]]
+
+[[HTTP Auth|auth.js]]
+
+[[Open Async|openasync.js]]
