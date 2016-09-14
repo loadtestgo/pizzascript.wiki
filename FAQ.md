@@ -45,7 +45,7 @@ The 'currently known about' can be the kicker, as some http items (especially 3r
 
 **Q: Can I setup a Continuous Integration (CI) job to show performance over time?**
 
-For sure.  PizzaScript can be setup to generate a JUnit test report.  Check out the [Jenkins-Setup](https://github.com/loadtestgo/pizzascript/wiki/Jenkins-Setup).  Bamboo *probably* works with this too but we haven't tried yet. 
+For sure.  Check out the [Jenkins-Setup](https://github.com/loadtestgo/pizzascript/wiki/Jenkins-Setup).  Bamboo *probably* works very similar to this but we haven't tried yet. 
 
 **Q: What browsers are supported?**
 
