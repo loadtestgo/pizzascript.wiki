@@ -27,7 +27,7 @@ There's an IDE for writing and debugging scripts. CSS selectors can be generated
 for HTML elements by clicking on them.  This makes it very efficient to write scripts
 once you have a basic understanding of the API.
 
-**Q: When does PizzaScript consider a page loaded
+**Q: When does PizzaScript consider a page loaded**
 
 Basically when the spiny icon in the browser stops spinning.
 
@@ -43,6 +43,9 @@ All JavaScript currently known about is downloaded, parsed, executed for the fir
 
 The 'currently known about' can be the kicker, as some http items (especially 3rd party content) can reference other further http items.  There can also be timing issues where sometimes the last onload callback is executed before others get a chance to register their own onload callbacks and sometimes it isn't.
 
+**Q: Can I setup a Continuous Integration (CI) job to show performance over time **
+
+For sure.  PizzaScript can be setup to generate a JUnit test report.  Check out the [Jenkins-Setup](https://github.com/loadtestgo/pizzascript/wiki/Jenkins-Setup).  Bamboo *probably* works with this too but we haven't tried yet. 
 
 **Q: What browsers are supported?**
 
