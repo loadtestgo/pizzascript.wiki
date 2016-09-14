@@ -10,7 +10,7 @@ b.openAsync("www.yelp.com");
 b.waitForVisible("#find_desc");
 ```
 
-#### When a page is considered loaded
+#### When does PizzaScript consider a page loaded
 
 Basically when the spiny icon stops spinning.
 
