@@ -28,12 +28,21 @@ sudo ln -s /opt/pizzascript-0.2.6/bin/pizzascript /usr/local/bin/pizzascript
 
 * Create a new project in Jenkins to run your tests from
 * Setup source control to checkout your PizzaScript automation scripts
+
+![Jenkins Build Settings](http://pizzascript.org/jenkins-build.png)
+
 * Under build environment select 'Start Xvfb before the build, and shut it down after.'
+
+![Jenkins Build Settings](http://pizzascript.org/jenkins-xvfb.png)
+
 * Click 'Advanced...' under Xvfb
   * Make sure 'Let Xvfb choose display name' is selected
   * Set 'Timeout in seconds' to '5'
   * Set 'Xvfb display name offset' to '1'
+
 * Add a build step to run your scripts.  The ```--junit``` flag tells PizzaScript to export a JUnit test summary.  ```--output``` specifies the output directory.  ```-t 90``` specifies a 90 seconds timeout for each test.
+
+![Jenkins Build Settings](http://pizzascript.org/jenkins-postbuild.png)
 
 ``` 
 pizzascript scripts --junit --output results -t 90
@@ -41,11 +50,6 @@ pizzascript scripts --junit --output results -t 90
   * Add the post build step "Publish JUnit test result report".
   * Set the "Test report XMLs" to "results/junit.xml"
   * Under "Additional test report features", click 'Add' and add a "Publish test attachments" step. 
-
-![Jenkins Build Settings](http://pizzascript.org/jenkins-build.png)
-![Jenkins Build Settings](http://pizzascript.org/jenkins-xvfb.png)
-![Jenkins Build Settings](http://pizzascript.org/jenkins-postbuild.png)
-
 
 ### Running
 
