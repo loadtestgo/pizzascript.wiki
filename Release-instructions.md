@@ -33,8 +33,7 @@ Attach the zip package built & tested earlier:
 
 ### Update links
 
-The following contain links need to manually updated:
+The following contain links to the distribution that need to manually updated:
 
 * The main [README.md](https://raw.githubusercontent.com/loadtestgo/pizzascript/HEAD/README.md)
-* The gh-pages [index.html](https://raw.githubusercontent.com/loadtestgo/pizzascript/gh-pages/index.html)
-
+* The pizzascript.org [index.html](https://raw.githubusercontent.com/loadtestgo/pizzascript/HEAD/docs/index.html)
