@@ -70,17 +70,21 @@ This can be useful if you want to run the browser headless, or only have SSH acc
 # PizzaScript Test Runner
 
 ```
+PizzaScript: 0.2.6
+
 pizzascript [options] [file]|[directory]
 
   --help / -h          print this help
-  --version / -v       print the version number
-  --timeout / -t       specify a per test timeout in seconds
-                       default is no timeout
+  --junit              save output in junit format junit.xml under directory specified by -output
+                       defaults to results-<timestamp>/junit.xml
   --output / -o <dir>  output screenshots and other results to this directory
                        output dir can be specified in json file
                        defaults to results-<timestamp>
-  --junit              save output in junit format junit.xml under directory specified by -output
-                       defaults to results-<timestamp>/junit.xml
+  --set / -s <setting> override a setting from settings.ini
+                       --set / -s can be repeated to override multiple settings
+  --timeout / -t <t>   specify a per test timeout in seconds
+                       default is no timeout
+  --version / -v       print the version number
 
 Run a file:
   pizzascript filename.js
@@ -111,5 +115,4 @@ TypeError: Cannot find function doesNotExist
 ```
 
 Details of all the pages and HTTP items downloaded can be saved off into a [Http Archive](https://dvcs.w3.org/hg/webperf/raw-file/tip/specs/HAR/Overview.html) file.
-
 
