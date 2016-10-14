@@ -9,13 +9,15 @@ Update the gradle.properties file using the gradle task:
 ````
 gradle clean
 gradle dist:distZip -Prelease
-unzip script-editor/build/distributions/pizzascript-x.x.x.zip
+unzip dist/build/distributions/pizzascript-x.x.x.zip
 pizzascript-x.x.x/bin/pizzascript-ide
 ````
 
 Verify that the editor loads and that basic functionality works.
 
 Run the tests in the script-tester directory.
+
+Check that in!
 
 ### Create new release in github
 
