@@ -10,7 +10,7 @@ b.openAsync("www.yelp.com");
 b.waitForVisible("#find_desc");
 ```
 
-#### When does PizzaScript consider a page loaded
+#### When does PizzaScript consider a page loaded?
 
 Basically when the spiny icon stops spinning.
 
@@ -22,7 +22,7 @@ All javascript / css / images currently known about are downloaded and parsed.
 
 2. onload
 
-All JavaScript currently known about is downloaded, parsed, executed for the first time, any onload callbacks are complete.
+All JavaScript currently known about is downloaded, parsed, executed for the first time, and any onload callbacks are complete.
 
-The 'currently known about' can be the kicker, as some http items (especially 3rd party content) can reference other further http items.  There can also be timing issues where sometimes the last onload callback is executed before others get a chance to register their own onload callbacks and sometimes it isn't.
+The 'currently known about' can be the kicker, as some http items (especially 3rd party content) can reference further http items.  There can also be timing issues where sometimes the last onload callback is executed before others get a chance to register their own onload callbacks and sometimes it isn't.
 
