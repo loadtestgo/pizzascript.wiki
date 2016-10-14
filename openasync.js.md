@@ -1,4 +1,4 @@
-Sometimes complex pages don't complete loading for a long time, but may be functionally interactive and have all the important visual parts loaded.  If you run have a page that take a long time to complete loading, you can call the Browser.openAsync() function, which is the same as the Browser.open() function except it doesn't wait for the page to complete loading.
+Sometimes complex pages don't complete loading for a long time, but may be functionally interactive and have all the important visual parts loaded.  If you have a page that takes a long time to complete loading, you can call the Browser.openAsync() function, which is the same as the Browser.open() function except it doesn't wait for the page to complete loading.
 
 ```javascript
 var b = pizza.open();
