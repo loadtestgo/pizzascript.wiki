@@ -28,7 +28,7 @@ Welcome to the PizzaScript wiki.
 
 [[Ad Block|adblock.js]]
 
-[[Write File|writefile.js]]
+[[Save Response Body|saveresponse.js]]
 
 [[Moar Examples >>|Examples]]
 
