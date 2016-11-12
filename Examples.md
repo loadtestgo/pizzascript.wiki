@@ -12,7 +12,7 @@
 
 [[Ad Block|adblock.js]]
 
-[[Write File|writefile.js]]
+[[Save HTTP response|saveresponse.js]]
 
 [[Redirect URLs|rewrite.js]]
 
@@ -33,3 +33,5 @@
 [[HTTP Auth|auth.js]]
 
 [[Open Async|openasync.js]]
+
+[[Java API|javaapi.js]]
