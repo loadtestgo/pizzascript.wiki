@@ -14,6 +14,8 @@
 
 [[Save HTTP response|saveresponse.js]]
 
+[[Save DOM|savedom.js]]
+
 [[Redirect URLs|rewrite.js]]
 
 [[Verify HTTP Request|verifyrequest.js]]
