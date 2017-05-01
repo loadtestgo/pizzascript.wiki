@@ -37,3 +37,5 @@
 [[Open Async|openasync.js]]
 
 [[Java API|javaapi.js]]
+
+[[Upload File|uploadfile.js]]
