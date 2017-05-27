@@ -47,10 +47,10 @@ More technically (but still not the whole story by a long shot unfortuantly), th
 
 1. domComplete
 
-All javascript / css / images currently known about are downloaded and parsed.
+    All javascript / css / images currently known about are downloaded and parsed.
 
 2. onload
 
-All JavaScript currently known about is downloaded, parsed, executed for the first time, any onload callbacks are complete.
+    All JavaScript code currently known about is downloaded, parsed, executed for the first time, any onload callbacks are complete.
 
-The 'currently known about' can be the kicker, as some http items (especially 3rd party content) can reference other further http items.  There can also be timing issues where sometimes the last onload callback is executed before others get a chance to register their own onload callbacks and sometimes it isn't.
+    The 'currently known about' can be the kicker, as some http items (especially 3rd party content) can reference other further http items.  There can also be timing issues where sometimes the last onload callback is executed before others get a chance to register their own onload callbacks and sometimes it isn't.
