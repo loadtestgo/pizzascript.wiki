@@ -10,6 +10,8 @@ Welcome to the PizzaScript wiki.
 
 [[settings.ini]]
 
+[[Running a Test Suite]]
+
 [[Jenkins Setup]]
 
 # Examples
